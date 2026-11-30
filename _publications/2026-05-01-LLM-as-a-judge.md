@@ -3,7 +3,7 @@ title: "LLM-as-a-judge for Machine Translation"
 collection: publications
 category: conferences
 permalink: /publication/2026-10-01-paper-title-number-3
-excerpt: 'LLM-as-a-judge for machine translation.'
+excerpt: 'How well can LLMs judge the quality of machine translated texts?' 
 date: 2026-05-01
 venue: 'Data Science Discovery Symposium'
 #slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
