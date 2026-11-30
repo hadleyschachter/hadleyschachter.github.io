@@ -9,7 +9,7 @@ date: 2025-05-05
 venue: 'Info 159: Natural Language Processing'
 # slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
 paperurl: 'https://hadleyschachter.github.io/files/2025-05-05-multilingual-WSD.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+citation: 'Schachter, Hadley. (2025). &quot;Multilingual Word Sense Disambiguation: A History and Current Approaches.&quot; <i>Info 159: Natural Language Processing</i>.'
 ---
 
 This survey presents a comprehensive overview of Multilingual Word Sense Disambiguation (mWSD) as of 2025, tracing its evolution from early rule based systems to contemporary neural and cross-lingual models. 
