@@ -4,7 +4,7 @@ collection: publications
 category: manuscripts
 venue_prefix: 'Paper for course:'
 permalink: /publication/2025-05-05-multilingual-WSD
-excerpt: 'Survey on Multilingual Word Sense Disambiguation'
+excerpt: 'How has multilingual word sense disambiguation evolved, and what approaches are currently used to identify word meanings across languages?'
 date: 2025-05-05
 venue: 'Info 159: Natural Language Processing'
 # slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
