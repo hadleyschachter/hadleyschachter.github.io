@@ -9,9 +9,8 @@ date: 2025-05-05
 venue: 'Linguistics 220: Advanced Syntax'
 slidesurl: 'https://hadleyschachter.github.io/files/2025-12-10-non-nominative-icelandic-subjects-handout.pdf'
 paperurl: 'https://hadleyschachter.github.io/files/2025-12-10-non-nominative-icelandic-subjects-paper.pdf'
-citation: 'Schachter, Hadley. (2025). &quot;Deriving Non-Nominative Subjects in Icelandic.&quot; UC Berkeley.'
+citation: 'Schachter, Hadley. (2025). &quot;Deriving Non-Nominative Subjects in Icelandic.&quot;, <i>Linguistics 220: Advanced Syntax</i>, UC Berkeley.'
+
 ---
 
-Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
-
-[text](../files/2025-12-10-non-nominative-icelandic-subjects.md)
+This paper examines the syntax of non-nominative subjects in Icelandic, exploring competing theoretical accounts of case assignment, grammatical relations, and subjecthood. It considers how Icelandic's case system challenges Minimalist assumptions about the relationship between nominative case and grammatical subjecthood.

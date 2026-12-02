@@ -2,7 +2,7 @@
 title: "Normative Coherence for Sustainability"
 collection: publications
 category: conferences
-permalink: /publication/2009-10-01-paper-title-number-1
+permalink: /publication/2024-05-01-normative-coherence-sustainability
 excerpt: 'How can normative coherence for sustainable development be operationalized for the promotion of transformative sustainable development as prioritized through the Sustainable Development Goals?'
 date: 2024-05-01
 venue: 'Data Science Discovery Symposium'
@@ -11,7 +11,4 @@ paperurl: 'https://hadleyschachter.github.io/files/2024-05-01-normative-coherenc
 #bibtexurl: 'https://academicpages.github.io/files/bibtex1.bib'
 citation: 'Hadley, You. (2009). &quot;Paper Title Number 1.&quot; <i>Data Science Discovery Program</i>. 1(1).'
 ---
-In this project, worked on how LLMs can track sustainability in Mexican law corpora.
-
-Give a cooler name!
- 
+Explores how normative coherence can be operationalized to support transformative sustainable development. Examines the alignment of sustainability principles and priorities across the United Nations Sustainable Development Goals (SDGs), with the goal of developing a framework for evaluating coherence and identifying opportunities for more integrated policy approaches. 
