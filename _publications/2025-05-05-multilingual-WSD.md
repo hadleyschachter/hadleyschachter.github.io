@@ -3,7 +3,7 @@ title: "Multilingual Word Sense Disambiguation: A History and Current Approaches
 collection: publications
 category: manuscripts
 venue_prefix: 'Paper for course:'
-permalink: /publication/2010-10-01-paper-title-number-2
+permalink: /publication/2025-05-05-multilingual-WSD
 excerpt: 'Survey on Multilingual Word Sense Disambiguation'
 date: 2025-05-05
 venue: 'Info 159: Natural Language Processing'

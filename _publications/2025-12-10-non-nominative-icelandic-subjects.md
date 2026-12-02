@@ -4,8 +4,8 @@ collection: publications
 category: manuscripts
 venue_prefix: 'Paper for course:'
 permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'Survey on Multilingual Word Sense Disambiguation'
-date: 2025-05-05
+excerpt: 'This paper examines the syntax of non-nominative subjects in Icelandic, exploring competing theoretical accounts of case assignment, grammatical relations, and subjecthood. '
+date: 2025-12-10
 venue: 'Linguistics 220: Advanced Syntax'
 slidesurl: 'https://hadleyschachter.github.io/files/2025-12-10-non-nominative-icelandic-subjects-handout.pdf'
 paperurl: 'https://hadleyschachter.github.io/files/2025-12-10-non-nominative-icelandic-subjects-paper.pdf'
