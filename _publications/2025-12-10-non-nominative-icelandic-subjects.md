@@ -13,3 +13,5 @@ citation: 'Schachter, Hadley. (2025). &quot;Multilingual Word Sense Disambiguati
 ---
 
 Using [MathJax](https://www.mathjax.org/) in the description is supported - $$E=mc^2$$ - however, the use must be mindful that the default delimiters are `$$...$$` and `\\[...\\]` which differs from the `$...$` that is typically expected.
+
+[text](../files/2025-12-10-non-nominative-icelandic-subjects.md)
