@@ -7,12 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I recently graduated from UC Berkeley where I studied Computer Science, Data Science, and Linguistics. I am now applying to PhD programs with a focus on multilingual NLP and low resource machine translation.
+I recently graduated from UC Berkeley, where I studied Computer Science, Data Science, and Linguistics. I am interested in multilingual natural language processing, particularly low-resource machine translation, cross-lingual transfer, and the representation of morphologically complex languages in large language models.
 
-
-
-I am interested in how LLMs account for morphologically complex languages, ethical implications of AI, and cross lingual transfer. I am interested in data synthesis.
-
+My research interests include how linguistic structure influences language model representations and generalization, data synthesis for low-resource languages, and the development of more equitable and linguistically informed language technologies.
 
 ------
 
