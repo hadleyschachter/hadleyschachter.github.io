@@ -11,6 +11,7 @@ I recently graduated from UC Berkeley, where I studied Computer Science, Data Sc
 
 My research interests include how linguistic structure influences language model representations and generalization, data synthesis for low-resource languages, and the development of more equitable and linguistically informed language technologies.
 
+In my spare time, I like to play the piano, learn languages, and go on runs. 
 ------
 
 <!-- 
