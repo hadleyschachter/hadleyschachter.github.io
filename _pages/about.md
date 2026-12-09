@@ -13,7 +13,7 @@ Specifically, my research interests include how linguistic structure influences 
 
 <!-- In my spare time, I like to play the piano (Rachmainoff is hands down my favorite composer of all time), learn languages (I'm currently studying Mandarin Chinese, but I am most prorficint in Nordic langauges), and go on runs (at school in the Berkely hills, home in nyc, through central park).  -->
 
-In my spare time, I like to play the piano (Rachmaninoff is hands down my favorite composer), learn languages , and go on runs.
+In my spare time, I like to play the piano (Rachmaninoff is hands down my favorite composer), learn languages, and go on runs.
 
 
 ------
